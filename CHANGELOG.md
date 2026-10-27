@@ -8,6 +8,17 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### product-management 0.6.0
+
+- Added tracker-agnostic issue-authoring skills: `write-initiative`,
+  `write-epic`, `write-story` (markdown, Linear-shaped, or Jira-shaped;
+  draft-for-review before apply).
+- Shared reference: `references/issue-writing.md`; initiative type + schema in
+  `tasks/references/work-items.md`; path/routing updates in product and
+  delivery conventions.
+- Near-miss disambiguation on `tasks`, `write-spec`, and `backlog-refine`;
+  catalogue updates in README, CONNECTORS, AGENTS, and `skills-index:find`.
+
 ### search-optimisation 0.5.0
 
 - Added `seo-agency` agent: scheduled orchestrator that gathers sources, runs the due
@@ -322,7 +333,7 @@ no 1.0.0 yet.
 
 ### plugin-management 0.2.1
 
-- **New plugin:** ported from tempster-plugin — `create-plugin`, `customize-plugin`, and component-authoring skills (structure, skills, agents, commands, hooks, MCP, settings, portability, marketplace/release) plus four sub-agents.
+- **New plugin:** `create-plugin`, `customize-plugin`, and component-authoring skills (structure, skills, agents, commands, hooks, MCP, settings, portability, marketplace/release) plus four sub-agents.
 - **BREAKING:** `skill-authoring` folded into `plugin-management`. Reinstall as `plugin-management@carinya-plugins`; invoke `/plugin-management:skills-qa` and `/plugin-management:skill-review` (was `/skill-authoring:…`). Scripts live under `plugin-management/scripts/`.
 
 ### brand-creative 0.4.1
